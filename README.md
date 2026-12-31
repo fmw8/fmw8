@@ -104,18 +104,6 @@ I value clean architecture, thoughtful engineering, continuous learning and buil
 
 I believe in understanding problems deeply, writing purposeful code and continuously improving the way technology is designed and delivered.
 
-### GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fmw8&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fmw8&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fmw8&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
 
 <p align="center">
   <sub>Curiosity drives innovation. Engineering makes it possible.</sub>
